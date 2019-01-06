@@ -15,8 +15,8 @@ Steps to get you up and running:
 2. Install all npm dependancies via cli (npm install)
 3. Add .env file in the project's root (shoot me a DM and I can encrypt this info over)
 4. In your cli, navigate to the project directory and execute either 'expo start' or 'npm start' commands
-5. If you are using an iPhone, you can open up your camera app, and hover over the barcode in your console. You will get an alert from expo, which you can click on, and it will then open up the Expo app and begin unbundling the code.
-6. If you are using an Android device, you can open up the expo app, then take a picture of the barcode. This will then begin to unbundle the code.
+5. If you are an iOS user, you can open up your camera app, and hover over the barcode in your console. You will get an alert from expo, which you can tap on, and it will then open up the Expo app and begin unbundling the code.
+6. If you are an Android user, you can open up the expo app, then take a picture of the barcode. This will then begin to unbundle the code.
 
 Once the code has finished unbundling, the app should be running!
 
